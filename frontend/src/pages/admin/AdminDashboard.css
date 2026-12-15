@@ -1,0 +1,138 @@
+
+.admin-dashboard {
+    display: flex;
+    min-height: 100vh;
+    background: #f5f6fa;
+}
+
+/* Sidebar */
+
+.admin-sidebar {
+    width: 250px;
+    background: #252525;
+    color: white;
+    padding: 30px 20px;
+}
+
+.admin-sidebar h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #e63946;
+}
+
+.admin-sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.admin-sidebar button {
+    padding: 14px;
+    text-align: left;
+    background: transparent;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.admin-sidebar button:hover {
+    background: #e63946;
+}
+
+/* Main Content */
+
+.admin-main {
+    flex: 1;
+    padding: 35px;
+}
+
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.admin-header h1 {
+    color: #252525;
+    font-size: 30px;
+}
+
+.admin-header p {
+    color: #777;
+}
+
+/* Statistics Cards */
+
+.admin-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.stat-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.stat-card h3 {
+    color: #777;
+    font-size: 15px;
+    margin-bottom: 18px;
+}
+
+.stat-card h2 {
+    color: #e63946;
+    font-size: 30px;
+}
+
+.admin-logout-btn {
+    background: #c0392b !important;
+    margin-top: 20px;
+}
+
+.admin-logout-btn:hover {
+    background: #922b21 !important;
+}
+
+
+/* Responsive */
+
+@media (max-width: 1000px) {
+    .admin-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .admin-dashboard {
+        flex-direction: column;
+    }
+
+    .admin-sidebar {
+        width: 100%;
+    }
+
+    .admin-sidebar h2 {
+        margin-bottom: 20px;
+    }
+
+    .admin-main {
+        padding: 20px;
+    }
+
+    .admin-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+}

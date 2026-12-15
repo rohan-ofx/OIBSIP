@@ -1,0 +1,277 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.custom-pizza-page {
+  min-height: 100vh;
+  background: #fffaf5;
+  color: #29221f;
+  font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.custom-navbar {
+  min-height: 75px;
+  padding: 0 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+}
+
+.custom-logo {
+  font-size: 27px;
+  font-weight: 800;
+  text-decoration: none;
+  color: #24201e;
+}
+
+.custom-logo span {
+  color: #e94b25;
+}
+
+.custom-navbar div {
+  display: flex;
+  gap: 30px;
+}
+
+.custom-navbar div a {
+  text-decoration: none;
+  color: #39312d;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.custom-navbar div a:hover {
+  color: #e94b25;
+}
+
+/* Hero */
+.custom-header {
+  padding: 75px 20px;
+  text-align: center;
+  color: white;
+  background: linear-gradient(120deg, #351b15, #7b3020, #e94b25);
+}
+
+.custom-header p {
+  color: #ffc7a9;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+.custom-header h1 {
+  font-size: 44px;
+  margin: 0 0 15px;
+}
+
+.custom-header span {
+  color: #f8e5dc;
+  font-size: 16px;
+}
+
+/* Main container */
+.custom-container {
+  max-width: 1050px;
+  width: 90%;
+  margin: 45px auto;
+}
+
+/* Ingredient sections */
+.custom-section {
+  background: white;
+  padding: 28px;
+  margin-bottom: 25px;
+  border-radius: 16px;
+  border: 1px solid #f0e5dc;
+  box-shadow: 0 6px 22px rgba(70, 38, 20, 0.05);
+}
+
+.custom-section h2 {
+  font-size: 21px;
+  margin: 0 0 22px;
+  color: #30231e;
+}
+
+.custom-hint {
+  color: #8b817b;
+  font-size: 14px;
+  margin-top: -12px;
+  margin-bottom: 20px;
+}
+
+/* Ingredient cards */
+.custom-options {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.custom-options button {
+  position: relative;
+  min-height: 75px;
+  padding: 17px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  background: #fffaf6;
+  border: 1.5px solid #eee2d9;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  text-align: left;
+}
+
+.custom-options button:hover {
+  border-color: #e94b25;
+  background: #fff4ed;
+  transform: translateY(-3px);
+}
+
+.custom-options button span {
+  color: #39302b;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.custom-options button strong {
+  color: #e94b25;
+  font-size: 15px;
+  white-space: nowrap;
+}
+
+/* Selected ingredient */
+.custom-options button.selected {
+  background: #fff0e8;
+  border: 2px solid #e94b25;
+  box-shadow: 0 4px 14px rgba(233, 75, 37, 0.12);
+}
+
+.custom-options button.selected span {
+  color: #c43b1b;
+}
+
+.custom-options button.selected span::before {
+  content: "✓";
+  display: inline-flex;
+  width: 19px;
+  height: 19px;
+  justify-content: center;
+  align-items: center;
+  margin-right: 7px;
+  border-radius: 50%;
+  background: #e94b25;
+  color: white;
+  font-size: 12px;
+}
+
+/* Summary */
+.custom-summary {
+  margin-top: 35px;
+  padding: 32px;
+  border-radius: 18px;
+  color: white;
+  background: linear-gradient(125deg, #30201a, #51291f);
+  box-shadow: 0 10px 30px rgba(48, 32, 26, 0.15);
+}
+
+.custom-summary h2 {
+  font-size: 25px;
+  margin: 0 0 24px;
+}
+
+.custom-summary p {
+  padding-bottom: 12px;
+  margin: 12px 0;
+  color: #eadbd4;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.13);
+  line-height: 1.5;
+}
+
+.custom-summary h3 {
+  margin: 25px 0;
+  font-size: 26px;
+  color: #ff9b69;
+}
+
+/* Add to cart */
+.custom-add-btn {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 10px;
+  background: #e94b25;
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.custom-add-btn:hover {
+  background: #c83b1b;
+  transform: translateY(-2px);
+}
+
+/* Footer */
+.custom-footer {
+  padding: 25px;
+  text-align: center;
+  background: #241a16;
+  color: #d8c9c1;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .custom-navbar {
+    padding: 18px 5%;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .custom-navbar div {
+    gap: 17px;
+    flex-wrap: wrap;
+  }
+
+  .custom-header {
+    padding: 55px 15px;
+  }
+
+  .custom-header h1 {
+    font-size: 32px;
+  }
+
+  .custom-container {
+    width: 92%;
+    margin: 30px auto;
+  }
+
+  .custom-section {
+    padding: 22px;
+  }
+
+  .custom-options {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .custom-options {
+    grid-template-columns: 1fr;
+  }
+
+  .custom-header h1 {
+    font-size: 28px;
+  }
+
+  .custom-summary {
+    padding: 23px;
+  }
+}

@@ -1,0 +1,279 @@
+
+.admin-pizzas {
+    min-height: 100vh;
+    padding: 30px;
+    background: #f5f5f5;
+}
+
+/* Header */
+
+.pizza-header {
+    margin-bottom: 25px;
+}
+
+.pizza-header h1 {
+    color: #252525;
+    margin-bottom: 8px;
+}
+
+.pizza-header p {
+    color: #777;
+}
+
+/* Messages */
+
+.pizza-message {
+    padding: 12px 15px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+.error-message {
+    background: #ffe5e5;
+    color: #c62828;
+}
+
+.success-message {
+    background: #e4f7e9;
+    color: #237a3b;
+}
+
+/* Add Pizza Form */
+
+.add-pizza-section {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 35px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.add-pizza-section h2 {
+    margin-bottom: 20px;
+    color: #252525;
+}
+
+.add-pizza-section form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-weight: 600;
+    color: #444;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #e63946;
+}
+
+.form-group textarea {
+    min-height: 85px;
+    resize: vertical;
+}
+
+.add-pizza-btn {
+    grid-column: 1 / -1;
+    padding: 13px;
+    background: #e63946;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.add-pizza-btn:hover {
+    background: #c92d39;
+}
+
+.add-pizza-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Pizza List */
+
+.pizza-list-section {
+    margin-top: 25px;
+}
+
+.pizza-list-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.pizza-list-header h2 {
+    color: #252525;
+}
+
+.pizza-list-header span {
+    background: #ffe5e5;
+    color: #d62839;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Pizza Cards */
+
+.pizza-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+}
+
+.pizza-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s;
+}
+
+.pizza-card:hover {
+    transform: translateY(-4px);
+}
+
+.pizza-card-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.pizza-card-content {
+    padding: 18px;
+}
+
+.pizza-card-content h3 {
+    color: #252525;
+    margin-bottom: 10px;
+}
+
+.pizza-card-content p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.5;
+    min-height: 42px;
+}
+
+.pizza-card-content h4 {
+    color: #e63946;
+    font-size: 19px;
+    margin-top: 12px;
+}
+
+.empty-pizzas {
+    padding: 25px;
+    background: white;
+    border-radius: 8px;
+    color: #777;
+    text-align: center;
+}
+
+.cancel-edit-btn {
+    grid-column: 1 / -1;
+    padding: 12px;
+    background: #666;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.cancel-edit-btn:hover {
+    background: #444;
+}
+
+.pizza-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.pizza-actions button {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.edit-pizza-btn {
+    background: #2878c7;
+}
+
+.edit-pizza-btn:hover {
+    background: #1d5e9e;
+}
+
+.delete-pizza-btn {
+    background: #e63946;
+}
+
+.delete-pizza-btn:hover {
+    background: #c92d39;
+}
+
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+    cursor: pointer;
+}
+
+.pizza-category {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    background-color: #e8f5e9;
+    color: #2e7d32;
+}
+
+/* Responsive */
+
+@media (max-width: 650px) {
+    .admin-pizzas {
+        padding: 15px;
+    }
+
+    .add-pizza-section form {
+        grid-template-columns: 1fr;
+    }
+
+    .pizza-list-header {
+        align-items: flex-start;
+        gap: 10px;
+    }
+}
+

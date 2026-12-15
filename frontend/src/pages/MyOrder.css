@@ -1,0 +1,148 @@
+
+.my-orders-page {
+    min-height: 100vh;
+    padding: 50px 7%;
+    background: #faf7f2;
+}
+
+.my-orders-page > h1 {
+    text-align: center;
+    font-size: 34px;
+    color: #252525;
+    margin-bottom: 40px;
+}
+
+/* Orders Container */
+
+.orders-container {
+    max-width: 1000px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+/* Order Card */
+
+.order-card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #eee8df;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+}
+
+/* Order Header */
+
+.order-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #eee;
+}
+
+.order-header h3 {
+    color: #292929;
+    font-size: 17px;
+}
+
+.order-status {
+    background: #fff3e0;
+    color: #b66b00;
+    padding: 8px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* Order Items */
+
+.order-items {
+    padding: 12px 0;
+}
+
+.order-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 0;
+}
+
+.order-item h4 {
+    color: #333;
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.order-item p {
+    color: #777;
+    font-size: 13px;
+}
+
+/* Order Footer */
+
+.order-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding-top: 18px;
+    border-top: 1px solid #eee;
+}
+
+.order-footer span {
+    color: #777;
+    font-size: 14px;
+}
+
+.order-footer h3 {
+    color: #e63946;
+    font-size: 18px;
+}
+
+/* Empty Orders */
+
+.empty-orders {
+    max-width: 500px;
+    margin: 60px auto;
+    text-align: center;
+    padding: 50px 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+}
+
+.empty-orders h2 {
+    color: #292929;
+    margin-bottom: 12px;
+}
+
+.empty-orders p {
+    color: #888;
+    font-size: 14px;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+    .my-orders-page {
+        padding: 35px 5%;
+    }
+
+    .my-orders-page > h1 {
+        font-size: 27px;
+    }
+
+    .order-card {
+        padding: 18px;
+    }
+
+    .order-header,
+    .order-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

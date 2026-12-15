@@ -1,0 +1,267 @@
+
+/* Main Checkout Page */
+
+.checkout-page {
+    min-height: 100vh;
+    padding: 55px 7%;
+    background: #faf7f2;
+}
+
+.checkout-page h1 {
+    text-align: center;
+    font-size: 36px;
+    color: #252525;
+    margin-bottom: 45px;
+    font-weight: 750;
+}
+
+/* Main Layout */
+
+.checkout-container {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    grid-template-areas:
+        "address summary"
+        "address payment";
+    gap: 25px;
+    max-width: 1150px;
+    margin: auto;
+    align-items: start;
+}
+
+/* Common Card Design */
+
+.checkout-container > div {
+    background: #fff;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+    border: 1px solid #f0ece6;
+}
+
+.address-section {
+    grid-area: address;
+}
+
+.summary-section {
+    grid-area: summary;
+}
+
+.payment-section {
+    grid-area: payment;
+}
+
+/* Section Headings */
+
+.checkout-container h2 {
+    font-size: 21px;
+    color: #242424;
+    margin-bottom: 25px;
+    font-weight: 700;
+}
+
+.section-subtitle {
+    color: #888;
+    font-size: 14px;
+    margin-top: -15px;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+/* Delivery Address Form */
+
+.form-group {
+    margin-bottom: 17px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #444;
+    margin-bottom: 9px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #e5e1dc;
+    border-radius: 10px;
+    outline: none;
+    font-size: 14px;
+    background: #fdfcfb;
+    transition: 0.3s;
+    box-sizing: border-box;
+}
+
+.form-group input:focus {
+    border-color: #e63946;
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(230, 57, 70, 0.08);
+}
+
+.form-group input::placeholder {
+    color: #aaa;
+}
+
+/* Order Summary */
+
+.summary-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 17px 0;
+    border-bottom: 1px solid #f0ece6;
+}
+
+.summary-details h4 {
+    font-size: 15px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 7px;
+}
+
+.summary-details p {
+    color: #888;
+    font-size: 13px;
+}
+
+.summary-price {
+    font-weight: 700;
+    color: #333;
+    white-space: nowrap;
+    font-size: 15px;
+}
+
+/* Price Breakdown */
+
+.price-breakdown {
+    margin-top: 22px;
+}
+
+.price-breakdown > div {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 14px;
+    font-size: 14px;
+    color: #777;
+}
+
+.free-delivery {
+    color: #218838;
+    font-weight: 700;
+}
+
+/* Final Total */
+
+.summary-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 22px;
+    padding-top: 18px;
+    border-top: 1px dashed #ddd;
+}
+
+.summary-total h3 {
+    font-size: 16px;
+    color: #333;
+}
+
+.summary-total h3:last-child {
+    color: #e63946;
+    font-size: 22px;
+    font-weight: 750;
+}
+
+/* Payment Section */
+
+.payment-option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 17px;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    background: #fdfcfb;
+    color: #444;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.payment-option:hover {
+    border-color: #e63946;
+    background: #fffafa;
+}
+
+.payment-option input[type="radio"] {
+    accent-color: #e63946;
+    width: 17px;
+    height: 17px;
+    cursor: pointer;
+}
+
+/* Place Order Button */
+
+.place-order-btn {
+    width: 100%;
+    padding: 16px;
+    margin-top: 22px;
+    border: none;
+    border-radius: 10px;
+    background: #e63946;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.place-order-btn:hover {
+    background: #c92532;
+    transform: translateY(-2px);
+    box-shadow: 0 7px 18px rgba(230, 57, 70, 0.2);
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+    .checkout-page {
+        padding: 35px 5%;
+    }
+
+    .checkout-page h1 {
+        font-size: 29px;
+        margin-bottom: 30px;
+    }
+
+    .checkout-container {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "address"
+            "summary"
+            "payment";
+        gap: 20px;
+    }
+
+    .checkout-container > div {
+        padding: 22px;
+    }
+}
+
+@media (max-width: 480px) {
+    .checkout-page h1 {
+        font-size: 25px;
+    }
+
+    .checkout-container h2 {
+        font-size: 19px;
+    }
+
+    .summary-total h3:last-child {
+        font-size: 19px;
+    }
+}
